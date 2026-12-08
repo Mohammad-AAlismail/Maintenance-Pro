@@ -4,6 +4,7 @@
   <p>Automated maintenance map layouts for ArcGIS Pro</p>
   <p><strong>Select · Review · Export</strong></p>
   <p>Version 2.2 | Tested on ArcGIS Pro 3.7</p>
+  <p><strong>Developed by Mohammed Al Ismail</strong></p>
 </div>
 
 ## Overview
@@ -26,7 +27,7 @@ Smart Layout is an ArcGIS Pro add-in that turns selected maintenance features in
 
 **[Download the installation package (.esriAddinX)](downloads/MaintenanceSmartLayout37.esriAddinX)**
 
-The interface is V2.2; the original package manifest identifies version 2.1. The installer is distributed unchanged.
+Version 2.2 includes developer attribution and GitHub and User Guide buttons in the Maintenance Pro ribbon. The installer requires ArcGIS Pro 3.7 or a compatible later version; older versions have not been verified.
 
 To install:
 1. Close ArcGIS Pro.
@@ -85,6 +86,8 @@ To install:
 7. حدد نقطة واحدة، وراجع البيانات، ثم اضغط Export Layout.
 
 يمكنك استخدام رقم العنصر لتسمية الملف تلقائيًا أو كتابة اسم مخصص. عند تفعيل العزل، تحقق من ظهور العنصر المطلوب في الإخراج دون نقاط الصيانة الأخرى.
+
+**تطوير: Mohammed Al Ismail**
 
 **التوافق:** تم اختبار الأداة على ArcGIS Pro 3.7. الإصدارات الأقدم تحتاج إلى اختبار مستقل قبل اعتمادها.
 
