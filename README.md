@@ -1,11 +1,34 @@
+
 <div align="center">
   <img src="assets/icon.png" width="64" alt="Smart Layout icon">
   <h1>Maintenance Pro · Smart Layout</h1>
   <p>Automated maintenance map layouts for ArcGIS Pro</p>
   <p><strong>Select · Review · Export</strong></p>
-  <p>Version 2.2 | Tested on ArcGIS Pro 3.7</p>
+  <p>Version 2.2 | Tested on ArcGIS Pro 3.0 and 3.7</p>
   <p><strong>Developed by Mohammed Al Ismail</strong></p>
+
+  <a href="https://github.com/Mohammad-AAlismail/Maintenance-Pro/raw/main/downloads/MaintenanceSmartLayout37.esriAddinX">
+    <img src="https://img.shields.io/badge/Download-ArcGIS%20Pro%203.7-17657D?style=for-the-badge" alt="Download Standard Edition">
+  </a>
+  <a href="https://github.com/Mohammad-AAlismail/Maintenance-Pro/raw/main/downloads/MaintenanceSmartLayout30%281%29.esriAddinX">
+    <img src="https://img.shields.io/badge/Download-ArcGIS%20Pro%203.0%2B-17784B?style=for-the-badge" alt="Download Compatibility Edition">
+  </a>
 </div>
+
+---
+
+## Download Maintenance Pro V2.2
+
+Choose the edition that matches your ArcGIS Pro version.
+
+| Edition | Target version | Download |
+| --- | --- | --- |
+| Standard Edition | ArcGIS Pro 3.7 | [Download](https://github.com/Mohammad-AAlismail/Maintenance-Pro/raw/main/downloads/MaintenanceSmartLayout37.esriAddinX) |
+| Compatibility Edition | ArcGIS Pro 3.0+ | [Download](https://github.com/Mohammad-AAlismail/Maintenance-Pro/raw/main/downloads/MaintenanceSmartLayout30%281%29.esriAddinX) |
+
+Both editions provide the same core Smart Layout workflow.
+
+Tested on ArcGIS Pro 3.0 and 3.7. Intermediate versions have not been individually verified.
 
 ## Overview
 
@@ -20,28 +43,38 @@ Smart Layout is an ArcGIS Pro add-in that turns selected maintenance features in
 - Generate a QR code from a configured field or a Google Maps link built from the selected point converted to WGS84.
 - Preserve the original layout title, enter a custom title, or read a title from a field.
 - Export PDF, PNG, JPG or TIFF at 96, 150, 300 or 600 DPI.
-- Use the asset identifier (or OBJECTID if unmapped) as the automatic file name, or enter a custom name.
+- Automatically suppress selection highlighting during export.
+- Restore feature selection after export.
+- Use the asset identifier or OBJECTID as the automatic file name, or enter a custom name.
 - Save settings and start/stop automatic selection updates.
+- Access GitHub and the User Guide directly from the Maintenance Pro ribbon.
 
 ## Installation
 
-**[Download the installation package (.esriAddinX)](downloads/MaintenanceSmartLayout37.esriAddinX)**
+1. Download the appropriate edition from the download section above.
+2. Close ArcGIS Pro.
+3. Double-click the downloaded .esriAddinX file.
+4. Follow the installation dialog.
+5. Open your ArcGIS Pro project.
+6. Select the Maintenance Pro ribbon and open Smart Layout.
 
-Version 2.2 includes developer attribution and GitHub and User Guide buttons in the Maintenance Pro ribbon. The installer requires ArcGIS Pro 3.7 or a compatible later version; older versions have not been verified.
+Visual Studio is not required for installation.
 
-To install:
-1. Close ArcGIS Pro.
-2. Double-click the .esriAddInX file and follow the installation dialog.
-3. Open your ArcGIS Pro project.
-4. Select **Maintenance Pro → Smart Layout**.
+The add-in is not digitally signed. Install only from a trusted source and in accordance with your organization's security policies.
 
 ### Compatibility
 
-| ArcGIS Pro | Status |
-| --- | --- |
-| 3.7 | Tested by the developer |
-| 3.5–3.6 | Not yet verified |
-| 3.0–3.4 | Not yet verified |
+| ArcGIS Pro | Recommended edition | Status |
+| --- | --- | --- |
+| 3.7 | Standard Edition | Tested |
+| 3.6 | Compatibility Edition | Not individually verified |
+| 3.5 | Compatibility Edition | Not individually verified |
+| 3.4 | Compatibility Edition | Not individually verified |
+| 3.3 | Compatibility Edition | Not individually verified |
+| 3.2 | Compatibility Edition | Not individually verified |
+| 3.1 | Compatibility Edition | Not individually verified |
+| 3.0 | Compatibility Edition | Tested |
+| 2.x | None | Not supported |
 
 ## Quick start
 
@@ -68,12 +101,33 @@ To install:
 - **Isolation:** Make sure the target map contains the maintenance layer corresponding to your selected feature.
 - **QR code:** Confirm that the source and picture element are configured, then scan the exported code to validate it.
 - **Export:** Verify that the output folder exists and is writable. Larger layouts and higher DPI can take longer.
+- **Compatibility:** Install the edition appropriate for your ArcGIS Pro version.
 
 ---
 
 ## شرح الأداة بالعربي
 
 تساعد أداة **Maintenance Pro – Smart Layout** على أتمتة إخراج خرائط الصيانة في ArcGIS Pro. بمجرد تحديد نقطة من طبقة الصيانة، تستطيع الأداة قراءة البيانات وتحديث المخطط وإنشاء رمز QR وإعداد الملف للتصدير.
+
+### تحميل الأداة
+
+| الإصدار | رابط التحميل |
+| --- | --- |
+| ArcGIS Pro 3.7 | [تحميل النسخة الأساسية](https://github.com/Mohammad-AAlismail/Maintenance-Pro/raw/main/downloads/MaintenanceSmartLayout37.esriAddinX) |
+| ArcGIS Pro 3.0+ | [تحميل نسخة التوافق](https://github.com/Mohammad-AAlismail/Maintenance-Pro/raw/main/downloads/MaintenanceSmartLayout30%281%29.esriAddinX) |
+
+### مميزات الأداة
+
+- قراءة بيانات العنصر المحدد تلقائيًا.
+- تحديث بيانات المخطط وربط الحقول.
+- دعم الحقول الإضافية والمخصصة.
+- إنشاء رمز QR تلقائيًا.
+- تحديد مقياس الرسم وموقع العنصر.
+- عزل نقطة الصيانة المطلوبة أثناء التصدير.
+- إخفاء لون التحديد أثناء الإخراج واستعادة التحديد بعد الانتهاء.
+- التصدير بصيغ PDF وPNG وJPG وTIFF.
+- حفظ إعدادات الأداة لكل مشروع.
+- تسمية الملفات تلقائيًا أو يدويًا.
 
 ### طريقة الاستخدام
 
@@ -84,11 +138,23 @@ To install:
 5. اختر الصيغة والجودة ومجلد الإخراج.
 6. احفظ الإعدادات واضغط Start.
 7. حدد نقطة واحدة، وراجع البيانات، ثم اضغط Export Layout.
+8. اضغط Stop عند الانتهاء.
 
 يمكنك استخدام رقم العنصر لتسمية الملف تلقائيًا أو كتابة اسم مخصص. عند تفعيل العزل، تحقق من ظهور العنصر المطلوب في الإخراج دون نقاط الصيانة الأخرى.
 
-**تطوير: Mohammed Al Ismail**
+### التوافق
 
-**التوافق:** تم اختبار الأداة على ArcGIS Pro 3.7. الإصدارات الأقدم تحتاج إلى اختبار مستقل قبل اعتمادها.
+تم اختبار الأداة على ArcGIS Pro 3.0 و3.7. تستهدف نسخة التوافق الإصدارات من 3.0 فما فوق، ولم يتم اختبار جميع الإصدارات الوسيطة بشكل مستقل.
+
+لا يتطلب تثبيت الأداة وجود Visual Studio.
 
 **الخصوصية:** لا تتضمن أمثلة هذا المستودع بيانات تشغيلية أو خرائط مشاريع حقيقية.
+
+---
+
+<div align="center">
+  <h3>Developed by Mohammed Al Ismail</h3>
+  <p>GIS · Spatial Automation · Smart Layouts</p>
+  <p>Maintenance Pro | Version 2.2</p>
+  <a href="https://github.com/Mohammad-AAlismail">GitHub Profile</a>
+</div>
